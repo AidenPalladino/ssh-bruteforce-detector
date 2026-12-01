@@ -1,3 +1,5 @@
+> This project has moved to my [detection-labs](https://github.com/AidenPalladino/detection-labs/tree/main/SSH-Bruteforce-Detector) repo, along with my other detection labs.
+
 # SSH Brute-Force: Attack and Detect
 
 | | |
